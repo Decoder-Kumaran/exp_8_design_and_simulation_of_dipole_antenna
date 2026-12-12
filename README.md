@@ -89,23 +89,44 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ---
 
-## Observations
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/4b760851-0b88-4348-802b-8fdb937a44ab" />
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/665eb2f1-2872-43d1-aae6-aa1f5c734597" />
 
-*(Include your own table / plots relevant to the experiment.)*
 
+The half-wave dipole antenna was modelled and simulated using Ansys HFSS at an operating frequency of 2.4 GHz.
+
+### Simulation Results
+
+| Parameter | Observed Value |
+|---|---|
+| Resonant Frequency | 2.4 GHz |
+| Return Loss (S11) | -20 dB |
+| VSWR | 1.22 |
+| Gain | 2.15 dBi |
+| Directivity | Approximately 2.15 dBi (ideal reference) |
 
 ### Graphs
 
-* S11 vs frequency
-*(Include your own graph)*
 
-* VSWR vs frequency
-*(Include your own graph)*
+**1. S11 vs Frequency**
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/58f20c74-7426-44d2-b4c7-4a8a8110662d" />
+The return loss graph shows the reflection coefficient of the antenna over the operating frequency range.
 
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+**2. VSWR vs Frequency**
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/e298d1f2-ed60-4bcd-8783-786df58d295f" />
+
+The VSWR graph indicates the impedance matching characteristics of the antenna.
+
+**3. 2-D E-plane and H-plane Radiation Patterns**
+<img width="1623" height="666" alt="image" src="https://github.com/user-attachments/assets/afc578ad-cfca-4ecf-a97e-13321546a9f4" />
+
+The E-plane shows a figure-of-eight radiation pattern, while the H-plane shows an approximately omnidirectional radiation pattern.
+
+**4. 3-D Radiation Pattern**
+
+The 3-D radiation pattern represents the radiation distribution of the antenna in different directions.
+
 ---
-
 ## Precautions
 
 1. Ensure the radiation boundary is at least λ/4 away from the antenna structure on all sides to avoid reflection errors.
@@ -115,14 +136,12 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+The half-wave dipole antenna was designed and simulated successfully using Ansys HFSS at a resonant frequency of **2.4 GHz**.
 
-Return loss = dB
+The observed return loss was **-20 dB**, VSWR was **1.22**, and gain was **2.15 dBi**.
 
-VSWR = 
-
-Gain = 
+---
 
 ## Conclusion
 
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A half-wave dipole antenna was successfully designed and simulated at 2.4 GHz using Ansys HFSS. The antenna characteristics were studied through return loss, VSWR, gain and radiation patterns. The obtained results indicate good impedance matching and the expected radiation characteristics of a half-wave dipole antenna.
